@@ -1,0 +1,15 @@
+[package]
+name = "ratatui-sdl"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ratatui = { version = "0.29.0", default-features = false }
+sdl2 = { version = "0.38.0", features = ["ttf"] }
+
+[dev-dependencies]
+color-eyre = "0.6.5"
+
+[[example]]
+name = "basic"
+path = "examples/basic.rs"
